@@ -1,0 +1,13 @@
+# Build artifacts & secrets — never commit
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+scripts/node_modules/
+scripts/.env
+
+# InvoiceLink test wallet — keystore + password stay local only
+wallet/*.keystore.json
+wallet/keystore-password.txt
+
+# Foundry dependencies — installed via `forge install`, not committed
+contracts/lib/
